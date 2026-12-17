@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cuidados Pets: informações, dicas, raças e ferramentas para cuidar bem do seu melhor amigo.">
+  <meta name="theme-color" content="#28634b">
+  <title>Cuidados Pets | Cuidado com carinho</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar page-width">
+      <a class="brand" href="#inicio" aria-label="Cuidados Pets, início">
+        <span class="brand-mark" aria-hidden="true">CP</span>
+        <span>cuidados<span class="brand-accent">pets</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#cuidados">Cuidados</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#racas">Raças</a>
+        <a href="#dicas">Dicas</a>
+        <a href="#conversor">Alimentação</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-width" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">Um carinho a mais faz diferença</p>
+        <h1>Seu melhor amigo merece <span>o melhor cuidado.</span></h1>
+        <p class="hero-description">Informação confiável e muito carinho para acompanhar você em cada fase da vida do seu cão.</p>
+        <a class="button button-primary" href="#cuidados">Descubra como cuidar <span aria-hidden="true">→</span></a>
+        <div class="hero-note"><span class="status-dot" aria-hidden="true"></span> Cuidado responsável começa com informação</div>
+      </div>
+      <div class="hero-photo">
+        <img src="images/introdog.jpg" alt="Golden retriever aproveitando um dia ao ar livre">
+        <div class="photo-badge"><span aria-hidden="true">✦</span> Amor em cada detalhe</div>
+      </div>
+    </section>
+
+    <section class="intro-strip" id="cuidados">
+      <div class="page-width intro-content">
+        <div>
+          <p class="eyebrow">O essencial para uma vida feliz</p>
+          <h2>Cuidado diário, saúde para a vida toda</h2>
+        </div>
+        <p>Uma rotina equilibrada de alimentação, higiene, movimento e acompanhamento veterinário ajuda seu cão a viver com mais saúde e bem-estar.</p>
+      </div>
+    </section>
+
+    <section class="section page-width care-section" aria-labelledby="care-title">
+      <div class="section-heading">
+        <p class="eyebrow">Comece pelo básico</p>
+        <h2 id="care-title">Pequenos cuidados, grandes demonstrações de amor</h2>
+      </div>
+      <div class="care-grid">
+        <article class="care-card">
+          <span class="care-icon" aria-hidden="true">🥣</span>
+          <h3>Alimentação</h3>
+          <p>Escolha um alimento completo adequado à idade, ao porte e às necessidades do seu cão. Mantenha água limpa sempre disponível.</p>
+        </article>
+        <article class="care-card">
+          <span class="care-icon" aria-hidden="true">🧼</span>
+          <h3>Higiene</h3>
+          <p>Escove os pelos com frequência e mantenha unhas, orelhas e dentes limpos. A frequência dos banhos depende da pelagem e da rotina.</p>
+        </article>
+        <article class="care-card">
+          <span class="care-icon" aria-hidden="true">🩺</span>
+          <h3>Prevenção</h3>
+          <p>Mantenha vacinas e antiparasitários em dia. Consultas preventivas ajudam a identificar mudanças de saúde mais cedo.</p>
+        </article>
+        <article class="care-card">
+          <span class="care-icon" aria-hidden="true">🐾</span>
+          <h3>Movimento</h3>
+          <p>Ofereça passeios, brincadeiras e estímulos mentais conforme a idade, a saúde e a energia do seu cão.</p>
+        </article>
+      </div>
+      <p class="care-disclaimer">Cada cão é único. Converse com um médico-veterinário para adaptar os cuidados às necessidades do seu pet.</p>
+    </section>
+
+    <section class="gallery-section" id="galeria">
+      <div class="page-width section">
+        <div class="section-heading section-heading-row">
+          <div>
+            <p class="eyebrow">Um pouco de fofura</p>
+            <h2>Galeria de focinhos felizes</h2>
+          </div>
+          <p>Toque em uma foto para ver de pertinho.</p>
+        </div>
+        <div class="gallery-grid" id="gallery-grid" aria-label="Galeria de fotos de cães"></div>
+      </div>
+    </section>
+
+    <section class="section page-width breeds-section" id="racas">
+      <div class="section-heading">
+        <p class="eyebrow">Conheça novos companheiros</p>
+        <h2>Raças e jeitos de ser</h2>
+        <p>Pesquise por porte, temperamento ou nível de atividade para encontrar raças que combinam com o seu estilo de vida.</p>
+      </div>
+      <form class="filter-panel" id="breed-filters">
+        <label class="search-field">
+          <span>Buscar raça</span>
+          <input type="search" id="breed-search" placeholder="Ex.: Labrador" autocomplete="off">
+        </label>
+        <label>
+          <span>Porte</span>
+          <select id="size-filter">
+            <option value="">Todos os portes</option>
+            <option value="Pequeno">Pequeno</option>
+            <option value="Médio">Médio</option>
+            <option value="Grande">Grande</option>
+          </select>
+        </label>
+        <label>
+          <span>Temperamento</span>
+          <select id="temperament-filter">
+            <option value="">Todos</option>
+            <option value="Afetuoso">Afetuoso</option>
+            <option value="Calmo">Calmo</option>
+            <option value="Inteligente">Inteligente</option>
+            <option value="Protetor">Protetor</option>
+          </select>
+        </label>
+        <label>
+          <span>Atividade</span>
+          <select id="activity-filter">
+            <option value="">Todos os níveis</option>
+            <option value="Baixa">Baixa</option>
+            <option value="Moderada">Moderada</option>
+            <option value="Alta">Alta</option>
+          </select>
+        </label>
+        <button class="button button-outline" id="clear-filters" type="reset">Limpar filtros</button>
+      </form>
+      <p class="results-count" id="breed-count" aria-live="polite"></p>
+      <div class="breed-grid" id="breed-grid"></div>
+      <p class="care-disclaimer">Características são tendências gerais, não regras. Personalidade e necessidades variam entre indivíduos.</p>
+    </section>
+
+    <section class="tips-section" id="dicas">
+      <div class="page-width tips-layout">
+        <div class="tips-copy">
+          <p class="eyebrow">Dica para hoje</p>
+          <h2>Bem-estar também mora na rotina.</h2>
+          <p>Uma ideia simples para colocar em prática com seu companheiro.</p>
+        </div>
+        <article class="tip-card" aria-live="polite">
+          <span class="tip-number" id="tip-number">DICA 01</span>
+          <p id="tip-text"></p>
+          <button class="button button-light" id="next-tip" type="button">Ver outra dica <span aria-hidden="true">→</span></button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section page-width converter-section" id="conversor">
+      <div class="converter-intro">
+        <p class="eyebrow">Na hora de servir</p>
+        <h2>Conversor de medida de ração</h2>
+        <p>Converta uma medida de volume em uma estimativa de peso para facilitar o dia a dia.</p>
+      </div>
+      <form class="converter-card" id="converter-form">
+        <label>
+          <span>Quantidade</span>
+          <input id="food-amount" type="number" min="0.01" step="any" inputmode="decimal" placeholder="Ex.: 1.5" required>
+        </label>
+        <label>
+          <span>Medida de volume</span>
+          <select id="food-unit">
+            <option value="cup">Xícara(s)</option>
+            <option value="tablespoon">Colher(es) de sopa</option>
+          </select>
+        </label>
+        <label>
+          <span>Exibir resultado em</span>
+          <select id="weight-unit">
+            <option value="g">Gramas (g)</option>
+            <option value="kg">Quilogramas (kg)</option>
+          </select>
+        </label>
+        <button class="button button-primary" type="submit">Converter medida</button>
+        <p class="conversion-result" id="conversion-result" aria-live="polite">Informe a quantidade para ver o resultado.</p>
+        <p class="conversion-note">Estimativa baseada em 1 xícara = 100 g e 1 colher de sopa = 6,25 g. A densidade varia conforme a ração; confira a embalagem ou consulte o fabricante.</p>
+      </form>
+    </section>
+
+    <section class="notice-section">
+      <div class="page-width notice-content">
+        <span class="notice-icon" aria-hidden="true">♡</span>
+        <div>
+          <h2>Precisa de ajuda veterinária?</h2>
+          <p>Dificuldade para respirar, convulsões, sangramento intenso ou suspeita de intoxicação precisam de atendimento veterinário imediato. Não medique seu cão sem orientação profissional.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-width footer-content">
+      <a class="brand footer-brand" href="#inicio">
+        <span class="brand-mark" aria-hidden="true">CP</span>
+        <span>cuidados<span class="brand-accent">pets</span></span>
+      </a>
+      <p>Feito com carinho para quem ama cães.</p>
+      <p class="copyright">© <span id="current-year"></span> Cuidados Pets. Conteúdo informativo; não substitui orientação veterinária.</p>
+    </div>
+  </footer>
+
+  <a
+    class="whatsapp-float"
+    href="https://wa.me/?text=Ol%C3%A1%2C%20gostaria%20de%20saber%20mais%20sobre%20os%20cuidados%20com%20pets."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Abrir WhatsApp para escolher um contato"
+    title="Fale conosco pelo WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path d="M16 3.2A12.6 12.6 0 0 0 5.2 22.3L3.5 28.5l6.3-1.6A12.6 12.6 0 1 0 16 3.2Zm0 22.9c-2 0-3.9-.5-5.6-1.6l-.4-.2-3.7 1 1-3.6-.3-.4A10.4 10.4 0 1 1 16 26.1Zm5.7-7.8c-.3-.2-1.8-.9-2.1-1s-.5-.2-.7.2-.8 1-.9 1.2-.3.2-.6.1a8.6 8.6 0 0 1-2.5-1.5 9.4 9.4 0 0 1-1.7-2.1c-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.2-1.2 2.8 1.2 3.2 1.4 3.4a12 12 0 0 0 4.7 4.2c.6.2 1 .4 1.4.5.6.2 1.1.2 1.6.1.5-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4s-.3-.2-.6-.4Z"/>
+    </svg>
+  </a>
+
+  <dialog class="image-dialog" id="image-dialog" aria-label="Imagem da galeria ampliada">
+    <button class="dialog-close" id="dialog-close" type="button" aria-label="Fechar imagem">×</button>
+    <img id="dialog-image" src="" alt="">
+    <p id="dialog-caption"></p>
+  </dialog>
+</body>
+</html>
